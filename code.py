@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # code.py
 # This code file is for practicing how to use git, so there is no
 # specific code to be implemented that is required by CS3.
@@ -12,8 +11,7 @@ COUNTRY_POPULATION_NEGATIVE = "Error: Updated population cannot be negative."
 COUNTRY_LANGUAGE_NOT_TEXT = "Input Error: New language needs to be a word or text."
 
 # from future __import__ braces  <-- This was never an option.
-=======
->>>>>>> parent of a4c8069 (Added Getter and Setter Methods)
+
 from abc import ABC , abstractmethod
 from datetime import date, time, datetime
 import math
@@ -46,7 +44,6 @@ class Country:
         self.language = language
         self.laws = laws
 
-<<<<<<< HEAD
     # ========== Getter Methods ==========
     # Attributes are already public, but these getter methods 
     # are in case if their access level would be changed later on. 
@@ -116,8 +113,7 @@ class Country:
 
     # ==================================================
     
-=======
->>>>>>> parent of a4c8069 (Added Getter and Setter Methods)
+
     def conquer(self, country_obj):
         pass
 
@@ -126,8 +122,6 @@ class Country:
         pass
 
     def pass_law(self, new_law):
-<<<<<<< HEAD
-
         self.laws.append(new_law)
     
     def add_language(self, new_language):
@@ -138,6 +132,5 @@ class Country:
             self.language.append(new_language)
         else:
             print(error_message)
-=======
+
         self.laws.append(new_law)
->>>>>>> parent of a4c8069 (Added Getter and Setter Methods)
